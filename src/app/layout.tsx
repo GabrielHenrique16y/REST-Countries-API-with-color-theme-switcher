@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Nunito_Sans } from 'next/font/google';
 import './globals.css';
 
-export const nunito_sans = Nunito_Sans({
+const nunito_sans = Nunito_Sans({
     subsets: ['latin'],
     weight: ['300', '600', '800'],
     variable: '--font-nunito-sans',
